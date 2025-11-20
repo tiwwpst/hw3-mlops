@@ -1,0 +1,8 @@
+columns format version: 1
+6 columns:
+`transaction_id` String
+`state` LowCardinality(String)
+`category` LowCardinality(String)
+`transaction_amount` Decimal(9, 2)
+`transaction_date` Date
+`customer_id` String
