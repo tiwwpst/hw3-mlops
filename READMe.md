@@ -1,16 +1,18 @@
 ## Структура:
+```bash
 hw3/
 ├── .gitignore
 ├── README.md
-├── docker-compose.yml
-├── 01_create_main_table.sql
-├── 02_create_kafka_table.sql
-├── 03_create_materialized_view.sql
-├── 04_create_optimized_table.sql
-├── kafka_prod.py
-├── requirements.txt
-├── train.csv
-└── result.csv
+├── docker-compose.yml # Docker конфигурация
+├── 01_create_main_table.sql # Основные таблицы ClickHouse
+├── 02_create_kafka_table.sql # Kafka-таблицы
+├── 03_create_materialized_view.sql # Материализованные представления
+├── 04_create_optimized_table.sql # Оптимизированные таблицы
+├── kafka_prod.py # Скрипт загрузки данных в Kafka
+├── requirements.txt # Зависимости
+├── train.csv # Исходные данные
+└── result.csv # Результат аналитики
+```
 
 ## Перед запуском
 
